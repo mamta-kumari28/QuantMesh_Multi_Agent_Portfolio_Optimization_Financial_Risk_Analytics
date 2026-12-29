@@ -1,4 +1,7 @@
-# QuantMesh
+# QuantMesh — Multi-Agent Investment Analytics & Portfolio Optimization
+
+QuantMesh is a group project by **Mamta Kumari** and **Umang Kumar**. [Mamta’s repository](https://github.com/mamta-kumari28/QuantMesh_Multi_Agent_Portfolio_Optimization_Financial_Risk_Analytics) preserves the commit history of [Umang’s original repository](https://github.com/umang-kumar03/QuantMesh-Portfolio-Optimizer-using-Multi-Agent-RAG) through `fad3a89`. Each repository can be deployed independently.
+
 QuantMesh analyzes NSE portfolios with Yahoo Finance data, a Nifty 50 benchmark and a 20-session return forecast. Portfolio forecasts currently use a statistical fallback that blends stock and pooled historical returns.
 
 [Application and setup](QuantMesh/README.md) · [Model evaluation](QuantMesh/docs/MODEL_CARD.md) · [Verification](QuantMesh/docs/TEST_REPORT.md) · [Portfolio report](QuantMesh/artifacts/reports/live/QuantMesh.pdf)
@@ -7,7 +10,7 @@ QuantMesh analyzes NSE portfolios with Yahoo Finance data, a Nifty 50 benchmark 
 
 ## Planner and ML Research Lab archive
 
-The [single-page planner](https://quantmesh-portfolio-optimizer-using-multi-agent-rag-ae9uzosbru.streamlit.app/) uses real Yahoo prices or uploaded CSV/XLSX files. Optional company PDFs can affect current allocation under the [documented health and risk rules](QuantMesh/docs/PLANNER.md). The research archive preserves training, validation, tuning, importance, seen and unseen results and [actual versus predicted returns](QuantMesh/research/predictions-v20261213201327.csv.gz). No ML candidate beat zero return on validation RMSE.
+[Umang’s live single-page planner](https://quantmesh-portfolio-optimizer-using-multi-agent-rag-ae9uzosbru.streamlit.app/) uses real Yahoo prices or uploaded CSV/XLSX files. Optional company PDFs can affect current allocation under the [documented health and risk rules](QuantMesh/docs/PLANNER.md). The research archive preserves training, validation, tuning, importance, seen and unseen results and [actual versus predicted returns](QuantMesh/research/predictions-v20261213201327.csv.gz). No ML candidate beat zero return on validation RMSE.
 
 [Research roadmap](QuantMesh/research/README.md) · [Streamlit deployment](QuantMesh/docs/DEPLOYMENT.md)
 

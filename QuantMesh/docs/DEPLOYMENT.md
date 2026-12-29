@@ -1,21 +1,21 @@
 # Streamlit Community Cloud deployment
 
-## Publish the existing branch
+## Deploy Mamta Kumari’s copy
 
-1. Sign into [Community Cloud](https://share.streamlit.io/) with the connected GitHub account. Check the workspace for an existing QuantMesh app before creating another. For an existing deployment, check its branch and entry point and wait for the new commit to redeploy.
+1. Sign into [Community Cloud](https://share.streamlit.io/) with Mamta’s connected GitHub account and select the `mamta-kumari28` workspace. Use a separate app and public address for this repository. Leave Umang’s deployment untouched. If this repository already has an app, check its branch and entry point before creating another.
 2. Select **Create app**, then **Deploy a public app from GitHub**. Pick the repository from the list or enter it manually.
 3. Use the following settings, including capitalization.
 
 | Field | Value |
 |---|---|
-| Repository | `umang-kumar03/QuantMesh-Portfolio-Optimizer-using-Multi-Agent-RAG` |
+| Repository | `mamta-kumari28/QuantMesh_Multi_Agent_Portfolio_Optimization_Financial_Risk_Analytics` |
 | Branch | `main` |
 | Main file path | `QuantMesh/app.py` |
 | Advanced settings → Python version | `3.12` |
 | Secrets | Leave empty for the standard app |
 
 4. Save the advanced settings and select **Deploy**. Wait for startup to finish. Use the deployment logs to diagnose package or network failures.
-5. Copy the assigned public URL and open it in a signed-out window. Check the [existing app](https://quantmesh-portfolio-optimizer-using-multi-agent-rag-ae9uzosbru.streamlit.app/) for one Portfolio Builder with both sliders, optional PDFs and the market upload expander. Confirm no sidebar or chat. Run the default portfolio, check Backtesting and download the PDF. Only a successful public visit confirms deployment.
+5. Copy the assigned public URL and open it in a signed-out window. Check Mamta’s new app against [Umang’s reference app](https://quantmesh-portfolio-optimizer-using-multi-agent-rag-ae9uzosbru.streamlit.app/) for one Portfolio Builder with both sliders, optional PDFs and the market upload expander. Confirm no sidebar or chat. Run the default portfolio, check Backtesting and download both reports. To compare numerical results, supply the same CSV or Excel snapshot including Nifty 50 to both apps and use identical settings. Only a successful public visit confirms deployment.
 
 ## Runtime and privacy
 
